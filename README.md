@@ -34,6 +34,13 @@ api.frankfurter.dev, open.er-api.com for the gaps), kept in USD terms and shared
 [Quote](https://quote.carino.systems) can reuse it without a fetch of its own. `Carino-Systems/propagate.sh`
 copies it to the sites that carry it. `?base=MXN` opens the page on that base currency.
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install.
+
+A local copy has to be served, not opened from disk, because the page is ES modules:
+`python3 -m http.server 8000`, then http://localhost:8000. That needs Python 3: Fedora and Debian/Ubuntu have it, `brew install python` on a Mac, `winget install --id Python.Python.3.13` on Windows (where the command is `py -m http.server 8000`).
+
 ## Structure
 
 ```
