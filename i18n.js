@@ -15,6 +15,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Más',
         // greeting (written by carino-navbar.js)
@@ -119,6 +120,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — divisas, noticias y comercio',
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Mais',
         // greeting (written by carino-navbar.js)
@@ -223,6 +225,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — câmbio, notícias e comércio',
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'その他',
         // greeting (written by carino-navbar.js)
@@ -327,6 +330,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — 為替・ニュース・貿易',
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Ещё',
         // greeting (written by carino-navbar.js)
