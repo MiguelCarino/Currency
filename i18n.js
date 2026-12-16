@@ -15,6 +15,7 @@
 
 const I18N = {
     es: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Más',
         // greeting (written by carino-navbar.js)
@@ -119,6 +120,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — divisas, noticias y comercio',
     },
     'pt-BR': {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Mais',
         // greeting (written by carino-navbar.js)
@@ -223,6 +225,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — câmbio, notícias e comércio',
     },
     ja: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'その他',
         // greeting (written by carino-navbar.js)
@@ -327,6 +330,7 @@ const I18N = {
         'Carino Currency — FX, News & Trade': 'Carino Currency — 為替・ニュース・貿易',
     },
     ru: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // navbar overflow button (carino-navbar.js asks window.t)
         'More': 'Ещё',
         // greeting (written by carino-navbar.js)
