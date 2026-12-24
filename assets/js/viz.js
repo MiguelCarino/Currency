@@ -34,7 +34,7 @@ export function drawLineChart(canvas, points) {
   const accent = col('--accent', '#eab308');
   const grid = col('--border', '#262626');
   const axis = col('--text-muted', '#666');
-  const up = col('--ok', '#22c55e'), down = col('--err', '#ef4444');
+  const up = col('--ok', '#6cf489'), down = col('--err', '#ef4444');
 
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   const rect = canvas.getBoundingClientRect();
