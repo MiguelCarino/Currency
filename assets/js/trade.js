@@ -230,7 +230,7 @@ function drawTradeChart(canvas, exports, imports) {
   if (!canvas) return;
   const cs = getComputedStyle(document.documentElement);
   const col = (name, fb) => (cs.getPropertyValue(name).trim() || fb);
-  const okC = col('--ok', '#22c55e');
+  const okC = col('--ok', '#6cf489');
   const errC = col('--err', '#ef4444');
   const expC = col('--trade-exp', okC);   // Colourful: category hue; Gold: unset → --ok
   const impC = col('--trade-imp', errC);  // Colourful: category hue; Gold: unset → --err

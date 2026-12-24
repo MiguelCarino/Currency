@@ -264,7 +264,7 @@ body > .cur-actions { display: none; }
 .spark-line { stroke: var(--accent); stroke-width: 1.5; }
 .spark-dot  { fill: var(--accent); }
 .spark.up   .spark-line { stroke: var(--ok); }
-.spark.up   .spark-area { fill: rgba(34,197,94,0.12); }
+.spark.up   .spark-area { fill: color-mix(in srgb, var(--ok) 12%, transparent); }
 .spark.up   .spark-dot  { fill: var(--ok); }
 .spark.down .spark-line { stroke: var(--err); }
 .spark.down .spark-area { fill: rgba(239,68,68,0.12); }
